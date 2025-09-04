@@ -1,0 +1,2 @@
+# BOVINEX
+Mining Rig platform 
